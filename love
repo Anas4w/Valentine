@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Valentine 💌</title>
+<style>
+body {
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+
+.box {
+  background: rgba(0,0,0,0.3);
+  padding: 30px;
+  border-radius: 20px;
+  margin-top: 50px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background-color: #00ff88;
+}
+
+.no {
+  background-color: #ff4444;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+</style>
+
+<script>
+function sayYes() {
+  document.getElementById("content").innerHTML =
+  "<h1>YAYYY 😭💖</h1>" +
+  "<p>You just made my world brighter ✨</p>" +
+  "<p>You are my peace, my happiness, my everything 💞</p>" +
+  "<p>Even miles can't reduce my love for you 🌍❤️</p>" +
+  "<p>I promise to love you more every single day 💌</p>" +
+  "<h2>Happy Valentine's Day, My Love 💝</h2>";
+}
+
+function sayNo() {
+  document.getElementById("content").innerHTML =
+  "<h1>Excuse Me?? 😡😭</h1>" +
+  "<p>Arohi beta... go back and choose YES 😤💘</p>" +
+  "<p>Don't break my coder heart 💔👨‍💻</p>" +
+  "<button class='yes' onclick='sayYes()'>Okay Fine YES 😭💖</button>";
+}
+</script>
+</head>
+
+<body>
+<div class="box" id="content">
+<h1>Hey Arohi 💕</h1>
+<p>I made something special for you 💻✨</p>
+<p>Because distance means nothing when someone means everything ❤️</p>
+<h2>Will You Be My Valentine? 💘</h2>
+
+<button class="yes" onclick="sayYes()">YES 😍</button>
+<button class="no" onclick="sayNo()">NO 😒</button>
+</div>
+</body>
+</html>
